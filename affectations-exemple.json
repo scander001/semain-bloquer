@@ -1,0 +1,4108 @@
+{
+  "generatedAt": "2026-11-29T07:12",
+  "solver": "Google OR-Tools CP-SAT",
+  "optimizationStatus": "FEASIBLE",
+  "objective": {
+    "avoidableConflictCount": 8,
+    "surveillanceSpreadMinutes": 60,
+    "replacementSpreadMinutes": 60,
+    "workSpreadMinutes": 0
+  },
+  "assumptions": [
+    "Les heures de remplacement comptent pendant tout le temps où le professeur est disponible comme remplaçant pendant une plage d’examen.",
+    "Les créneaux qui se chevauchent partagent une équipe : le même professeur ne peut surveiller deux groupes simultanément.",
+    "Tous les professeurs non affectés à un groupe actif sont considérés remplaçants pendant cette période.",
+    "L’équilibre des heures est optimisé en premier ; les conflits matière/classe sont minimisés ensuite."
+  ],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "start": "08:00",
+      "end": "10:00",
+      "durationMinutes": 120,
+      "groups": [
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-01",
+          "subject": "Arabe",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-01-02",
+          "subject": "Arabe",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-02",
+          "subject": "Arabe",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-02",
+          "subject": "Arabe",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-02",
+          "subject": "Arabe",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-02",
+          "subject": "Arabe",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-02",
+          "subject": "Arabe",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-10",
+          "teacherName": "Prof10"
+        },
+        {
+          "teacherId": "T-15",
+          "teacherName": "Prof15"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-01-01",
+        "EX-01-02"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "start": "10:00",
+      "end": "12:00",
+      "durationMinutes": 120,
+      "groups": [
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-01-03",
+          "subject": "Arabe",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-16",
+          "teacherName": "Prof16"
+        },
+        {
+          "teacherId": "T-18",
+          "teacherName": "Prof18"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-01-03"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-02",
+          "subject": "Mathématiques",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-03",
+          "teacherName": "Prof3"
+        },
+        {
+          "teacherId": "T-12",
+          "teacherName": "Prof12"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-02-01",
+        "EX-02-02"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "start": "09:00",
+      "end": "10:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-01",
+          "subject": "Mathématiques",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-01",
+          "teacherName": "Prof1"
+        },
+        {
+          "teacherId": "T-02",
+          "teacherName": "Prof2"
+        },
+        {
+          "teacherId": "T-03",
+          "teacherName": "Prof3"
+        },
+        {
+          "teacherId": "T-04",
+          "teacherName": "Prof4"
+        },
+        {
+          "teacherId": "T-05",
+          "teacherName": "Prof5"
+        },
+        {
+          "teacherId": "T-06",
+          "teacherName": "Prof6"
+        },
+        {
+          "teacherId": "T-09",
+          "teacherName": "Prof9"
+        },
+        {
+          "teacherId": "T-11",
+          "teacherName": "Prof11"
+        },
+        {
+          "teacherId": "T-12",
+          "teacherName": "Prof12"
+        },
+        {
+          "teacherId": "T-13",
+          "teacherName": "Prof13"
+        },
+        {
+          "teacherId": "T-14",
+          "teacherName": "Prof14"
+        },
+        {
+          "teacherId": "T-17",
+          "teacherName": "Prof17"
+        }
+      ],
+      "supervisorsRequired": 6,
+      "replacementCount": 12,
+      "activeExamIds": [
+        "EX-02-01"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-02-03",
+          "subject": "Mathématiques",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-04",
+          "teacherName": "Prof4"
+        },
+        {
+          "teacherId": "T-17",
+          "teacherName": "Prof17"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-02-03"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "examId": "EX-03-01",
+          "subject": "Anglais",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-01",
+          "subject": "Anglais",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-01",
+          "subject": "Anglais",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-01",
+          "subject": "Anglais",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-01",
+          "subject": "Anglais",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-01",
+          "subject": "Anglais",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-02",
+          "subject": "Anglais",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-05",
+          "teacherName": "Prof5"
+        },
+        {
+          "teacherId": "T-06",
+          "teacherName": "Prof6"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-03-01",
+        "EX-03-02"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "start": "09:00",
+      "end": "10:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-03",
+          "subject": "Anglais",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-01",
+          "teacherName": "Prof1"
+        },
+        {
+          "teacherId": "T-13",
+          "teacherName": "Prof13"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-03-03"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-04",
+          "subject": "Technique",
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-05",
+          "subject": "Technique",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-05",
+          "subject": "Technique",
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-05",
+          "subject": "Technique",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-05",
+          "subject": "Technique",
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-05",
+          "subject": "Technique",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-05",
+          "subject": "Technique",
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-07",
+          "teacherName": "Prof7"
+        },
+        {
+          "teacherId": "T-08",
+          "teacherName": "Prof8"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-03-04",
+        "EX-03-05"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "start": "11:00",
+      "end": "12:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "examId": "EX-03-06",
+          "subject": "Technique",
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-07",
+          "teacherName": "Prof7"
+        },
+        {
+          "teacherId": "T-08",
+          "teacherName": "Prof8"
+        }
+      ],
+      "supervisorsRequired": 16,
+      "replacementCount": 2,
+      "activeExamIds": [
+        "EX-03-06"
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "examId": "EX-01-01",
+      "date": "2026-11-30",
+      "slot": "8ème",
+      "subject": "Arabe",
+      "start": "08:00",
+      "end": "10:00",
+      "durationMinutes": 120,
+      "groups": [
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-10",
+          "teacherName": "Prof10"
+        },
+        {
+          "teacherId": "T-15",
+          "teacherName": "Prof15"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "08:00",
+          "end": "10:00",
+          "durationMinutes": 120,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-10",
+              "teacherName": "Prof10"
+            },
+            {
+              "teacherId": "T-15",
+              "teacherName": "Prof15"
+            }
+          ],
+          "sharedPool": true
+        }
+      ],
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 2
+    },
+    {
+      "examId": "EX-01-02",
+      "date": "2026-11-30",
+      "slot": "9ème",
+      "subject": "Arabe",
+      "start": "08:00",
+      "end": "10:00",
+      "durationMinutes": 120,
+      "groups": [
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-10",
+          "teacherName": "Prof10"
+        },
+        {
+          "teacherId": "T-15",
+          "teacherName": "Prof15"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "08:00",
+          "end": "10:00",
+          "durationMinutes": 120,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-10",
+              "teacherName": "Prof10"
+            },
+            {
+              "teacherId": "T-15",
+              "teacherName": "Prof15"
+            }
+          ],
+          "sharedPool": true
+        }
+      ],
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 0
+    },
+    {
+      "examId": "EX-01-03",
+      "date": "2026-11-30",
+      "slot": "7ème",
+      "subject": "Arabe",
+      "start": "10:00",
+      "end": "12:00",
+      "durationMinutes": 120,
+      "groups": [
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-16",
+          "teacherName": "Prof16"
+        },
+        {
+          "teacherId": "T-18",
+          "teacherName": "Prof18"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "10:00",
+          "end": "12:00",
+          "durationMinutes": 120,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-16",
+              "teacherName": "Prof16"
+            },
+            {
+              "teacherId": "T-18",
+              "teacherName": "Prof18"
+            }
+          ],
+          "sharedPool": false
+        }
+      ],
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": false,
+      "missingRooms": 0,
+      "conflictCount": 2
+    },
+    {
+      "examId": "EX-02-01",
+      "date": "2026-12-01",
+      "slot": "9ème",
+      "subject": "Mathématiques",
+      "start": "08:00",
+      "end": "10:00",
+      "durationMinutes": 120,
+      "groups": [
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-03",
+          "teacherName": "Prof3"
+        },
+        {
+          "teacherId": "T-12",
+          "teacherName": "Prof12"
+        },
+        {
+          "teacherId": "T-01",
+          "teacherName": "Prof1"
+        },
+        {
+          "teacherId": "T-02",
+          "teacherName": "Prof2"
+        },
+        {
+          "teacherId": "T-04",
+          "teacherName": "Prof4"
+        },
+        {
+          "teacherId": "T-05",
+          "teacherName": "Prof5"
+        },
+        {
+          "teacherId": "T-06",
+          "teacherName": "Prof6"
+        },
+        {
+          "teacherId": "T-09",
+          "teacherName": "Prof9"
+        },
+        {
+          "teacherId": "T-11",
+          "teacherName": "Prof11"
+        },
+        {
+          "teacherId": "T-13",
+          "teacherName": "Prof13"
+        },
+        {
+          "teacherId": "T-14",
+          "teacherName": "Prof14"
+        },
+        {
+          "teacherId": "T-17",
+          "teacherName": "Prof17"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "08:00",
+          "end": "09:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-03",
+              "teacherName": "Prof3"
+            },
+            {
+              "teacherId": "T-12",
+              "teacherName": "Prof12"
+            }
+          ],
+          "sharedPool": true
+        },
+        {
+          "start": "09:00",
+          "end": "10:00",
+          "durationMinutes": 60,
+          "replacementCount": 12,
+          "teachers": [
+            {
+              "teacherId": "T-01",
+              "teacherName": "Prof1"
+            },
+            {
+              "teacherId": "T-02",
+              "teacherName": "Prof2"
+            },
+            {
+              "teacherId": "T-03",
+              "teacherName": "Prof3"
+            },
+            {
+              "teacherId": "T-04",
+              "teacherName": "Prof4"
+            },
+            {
+              "teacherId": "T-05",
+              "teacherName": "Prof5"
+            },
+            {
+              "teacherId": "T-06",
+              "teacherName": "Prof6"
+            },
+            {
+              "teacherId": "T-09",
+              "teacherName": "Prof9"
+            },
+            {
+              "teacherId": "T-11",
+              "teacherName": "Prof11"
+            },
+            {
+              "teacherId": "T-12",
+              "teacherName": "Prof12"
+            },
+            {
+              "teacherId": "T-13",
+              "teacherName": "Prof13"
+            },
+            {
+              "teacherId": "T-14",
+              "teacherName": "Prof14"
+            },
+            {
+              "teacherId": "T-17",
+              "teacherName": "Prof17"
+            }
+          ],
+          "sharedPool": false
+        }
+      ],
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 12,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 0
+    },
+    {
+      "examId": "EX-02-02",
+      "date": "2026-12-01",
+      "slot": "8ème",
+      "subject": "Mathématiques",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-03",
+          "teacherName": "Prof3"
+        },
+        {
+          "teacherId": "T-12",
+          "teacherName": "Prof12"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "08:00",
+          "end": "09:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-03",
+              "teacherName": "Prof3"
+            },
+            {
+              "teacherId": "T-12",
+              "teacherName": "Prof12"
+            }
+          ],
+          "sharedPool": true
+        }
+      ],
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 1
+    },
+    {
+      "examId": "EX-02-03",
+      "date": "2026-12-01",
+      "slot": "7ème",
+      "subject": "Mathématiques",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-04",
+          "teacherName": "Prof4"
+        },
+        {
+          "teacherId": "T-17",
+          "teacherName": "Prof17"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "10:00",
+          "end": "11:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-04",
+              "teacherName": "Prof4"
+            },
+            {
+              "teacherId": "T-17",
+              "teacherName": "Prof17"
+            }
+          ],
+          "sharedPool": false
+        }
+      ],
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": false,
+      "missingRooms": 0,
+      "conflictCount": 1
+    },
+    {
+      "examId": "EX-03-01",
+      "date": "2026-12-02",
+      "slot": "9ème",
+      "subject": "Anglais",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-05",
+          "teacherName": "Prof5"
+        },
+        {
+          "teacherId": "T-06",
+          "teacherName": "Prof6"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "08:00",
+          "end": "09:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-05",
+              "teacherName": "Prof5"
+            },
+            {
+              "teacherId": "T-06",
+              "teacherName": "Prof6"
+            }
+          ],
+          "sharedPool": true
+        }
+      ],
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 0
+    },
+    {
+      "examId": "EX-03-02",
+      "date": "2026-12-02",
+      "slot": "8ème",
+      "subject": "Anglais",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-05",
+          "teacherName": "Prof5"
+        },
+        {
+          "teacherId": "T-06",
+          "teacherName": "Prof6"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "08:00",
+          "end": "09:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-05",
+              "teacherName": "Prof5"
+            },
+            {
+              "teacherId": "T-06",
+              "teacherName": "Prof6"
+            }
+          ],
+          "sharedPool": true
+        }
+      ],
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 0
+    },
+    {
+      "examId": "EX-03-03",
+      "date": "2026-12-02",
+      "slot": "7ème",
+      "subject": "Anglais",
+      "start": "09:00",
+      "end": "10:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-08",
+          "teacherName": "Prof8",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-07",
+          "teacherName": "Prof7",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": [
+            "matière enseignée"
+          ]
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-01",
+          "teacherName": "Prof1"
+        },
+        {
+          "teacherId": "T-13",
+          "teacherName": "Prof13"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "09:00",
+          "end": "10:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-01",
+              "teacherName": "Prof1"
+            },
+            {
+              "teacherId": "T-13",
+              "teacherName": "Prof13"
+            }
+          ],
+          "sharedPool": false
+        }
+      ],
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": false,
+      "missingRooms": 0,
+      "conflictCount": 2
+    },
+    {
+      "examId": "EX-03-04",
+      "date": "2026-12-02",
+      "slot": "8ème",
+      "subject": "Technique",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-01",
+          "className": "8ème 1",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-02",
+          "className": "8ème 2",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-03",
+          "className": "8ème 3",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-04",
+          "className": "8ème 4",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "classId": "C8-05",
+          "className": "8ème 5",
+          "level": "8ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-07",
+          "teacherName": "Prof7"
+        },
+        {
+          "teacherId": "T-08",
+          "teacherName": "Prof8"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "10:00",
+          "end": "11:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-07",
+              "teacherName": "Prof7"
+            },
+            {
+              "teacherId": "T-08",
+              "teacherName": "Prof8"
+            }
+          ],
+          "sharedPool": true
+        }
+      ],
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 0
+    },
+    {
+      "examId": "EX-03-05",
+      "date": "2026-12-02",
+      "slot": "9ème",
+      "subject": "Technique",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-01",
+          "className": "9ème 1",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-02",
+          "className": "9ème 2",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C9-03",
+          "className": "9ème 3",
+          "level": "9ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-07",
+          "teacherName": "Prof7"
+        },
+        {
+          "teacherId": "T-08",
+          "teacherName": "Prof8"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "10:00",
+          "end": "11:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-07",
+              "teacherName": "Prof7"
+            },
+            {
+              "teacherId": "T-08",
+              "teacherName": "Prof8"
+            }
+          ],
+          "sharedPool": true
+        }
+      ],
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": true,
+      "missingRooms": 0,
+      "conflictCount": 0
+    },
+    {
+      "examId": "EX-03-06",
+      "date": "2026-12-02",
+      "slot": "7ème",
+      "subject": "Technique",
+      "start": "11:00",
+      "end": "12:00",
+      "durationMinutes": 60,
+      "groups": [
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 01",
+          "teacherId": "T-09",
+          "teacherName": "Prof9",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-01",
+          "className": "7ème 1",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 02",
+          "teacherId": "T-05",
+          "teacherName": "Prof5",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 03",
+          "teacherId": "T-03",
+          "teacherName": "Prof3",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-02",
+          "className": "7ème 2",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 04",
+          "teacherId": "T-18",
+          "teacherName": "Prof18",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 05",
+          "teacherId": "T-10",
+          "teacherName": "Prof10",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-03",
+          "className": "7ème 3",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 06",
+          "teacherId": "T-02",
+          "teacherName": "Prof2",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 07",
+          "teacherId": "T-01",
+          "teacherName": "Prof1",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-04",
+          "className": "7ème 4",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 08",
+          "teacherId": "T-06",
+          "teacherName": "Prof6",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 09",
+          "teacherId": "T-11",
+          "teacherName": "Prof11",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-05",
+          "className": "7ème 5",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 10",
+          "teacherId": "T-15",
+          "teacherName": "Prof15",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 11",
+          "teacherId": "T-04",
+          "teacherName": "Prof4",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-06",
+          "className": "7ème 6",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 12",
+          "teacherId": "T-16",
+          "teacherName": "Prof16",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 13",
+          "teacherId": "T-14",
+          "teacherName": "Prof14",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-07",
+          "className": "7ème 7",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 14",
+          "teacherId": "T-17",
+          "teacherName": "Prof17",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G1",
+          "room": "Salle 15",
+          "teacherId": "T-13",
+          "teacherName": "Prof13",
+          "conflicts": []
+        },
+        {
+          "classId": "C7-08",
+          "className": "7ème 8",
+          "level": "7ème",
+          "group": "G2",
+          "room": "Salle 16",
+          "teacherId": "T-12",
+          "teacherName": "Prof12",
+          "conflicts": []
+        }
+      ],
+      "substitutes": [
+        {
+          "teacherId": "T-07",
+          "teacherName": "Prof7"
+        },
+        {
+          "teacherId": "T-08",
+          "teacherName": "Prof8"
+        }
+      ],
+      "reservePeriods": [
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "durationMinutes": 60,
+          "replacementCount": 2,
+          "teachers": [
+            {
+              "teacherId": "T-07",
+              "teacherName": "Prof7"
+            },
+            {
+              "teacherId": "T-08",
+              "teacherName": "Prof8"
+            }
+          ],
+          "sharedPool": false
+        }
+      ],
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMin": 2,
+      "replacementCountMax": 2,
+      "sharedReplacementPool": false,
+      "missingRooms": 0,
+      "conflictCount": 0
+    }
+  ],
+  "teacherStats": [
+    {
+      "teacherId": "T-01",
+      "teacherName": "Prof1",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 2,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-02",
+      "teacherName": "Prof2",
+      "surveillanceMinutes": 600,
+      "replacementMinutes": 60,
+      "supervisionCount": 8,
+      "replacementCount": 1,
+      "conflictCount": 2,
+      "workMinutes": 660,
+      "surveillanceHours": 10.0,
+      "replacementHours": 1.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-03",
+      "teacherName": "Prof3",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 1,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-04",
+      "teacherName": "Prof4",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 1,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-05",
+      "teacherName": "Prof5",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 1,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-06",
+      "teacherName": "Prof6",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 1,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-07",
+      "teacherName": "Prof7",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 6,
+      "replacementCount": 2,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-08",
+      "teacherName": "Prof8",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 6,
+      "replacementCount": 2,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-09",
+      "teacherName": "Prof9",
+      "surveillanceMinutes": 600,
+      "replacementMinutes": 60,
+      "supervisionCount": 8,
+      "replacementCount": 1,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 10.0,
+      "replacementHours": 1.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-10",
+      "teacherName": "Prof10",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 1,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-11",
+      "teacherName": "Prof11",
+      "surveillanceMinutes": 600,
+      "replacementMinutes": 60,
+      "supervisionCount": 8,
+      "replacementCount": 1,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 10.0,
+      "replacementHours": 1.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-12",
+      "teacherName": "Prof12",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-13",
+      "teacherName": "Prof13",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-14",
+      "teacherName": "Prof14",
+      "surveillanceMinutes": 600,
+      "replacementMinutes": 60,
+      "supervisionCount": 8,
+      "replacementCount": 1,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 10.0,
+      "replacementHours": 1.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-15",
+      "teacherName": "Prof15",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 1,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-16",
+      "teacherName": "Prof16",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 1,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-17",
+      "teacherName": "Prof17",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 2,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    },
+    {
+      "teacherId": "T-18",
+      "teacherName": "Prof18",
+      "surveillanceMinutes": 540,
+      "replacementMinutes": 120,
+      "supervisionCount": 7,
+      "replacementCount": 1,
+      "conflictCount": 0,
+      "workMinutes": 660,
+      "surveillanceHours": 9.0,
+      "replacementHours": 2.0,
+      "workHours": 11.0
+    }
+  ],
+  "warnings": [
+    "2026-11-30 · 8ème · Arabe : 2 conflit(s) matière/classe signalé(s).",
+    "2026-11-30 · 7ème · Arabe : 2 conflit(s) matière/classe signalé(s).",
+    "2026-12-01 · 8ème · Mathématiques : 1 conflit(s) matière/classe signalé(s).",
+    "2026-12-01 · 7ème · Mathématiques : 1 conflit(s) matière/classe signalé(s).",
+    "2026-12-02 · 7ème · Anglais : 2 conflit(s) matière/classe signalé(s)."
+  ]
+}

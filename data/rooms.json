@@ -1,0 +1,82 @@
+[
+  {
+    "id": "R-01",
+    "name": "Salle 01",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-02",
+    "name": "Salle 02",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-03",
+    "name": "Salle 03",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-04",
+    "name": "Salle 04",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-05",
+    "name": "Salle 05",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-06",
+    "name": "Salle 06",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-07",
+    "name": "Salle 07",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-08",
+    "name": "Salle 08",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-09",
+    "name": "Salle 09",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-10",
+    "name": "Salle 10",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-11",
+    "name": "Salle 11",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-12",
+    "name": "Salle 12",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-13",
+    "name": "Salle 13",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-14",
+    "name": "Salle 14",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-15",
+    "name": "Salle 15",
+    "maxStudents": 30
+  },
+  {
+    "id": "R-16",
+    "name": "Salle 16",
+    "maxStudents": 30
+  }
+]

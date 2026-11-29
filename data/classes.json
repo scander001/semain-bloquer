@@ -1,0 +1,146 @@
+[
+  {
+    "id": "C7-01",
+    "level": "7ème",
+    "name": "7ème 1",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C7-02",
+    "level": "7ème",
+    "name": "7ème 2",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C7-03",
+    "level": "7ème",
+    "name": "7ème 3",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C7-04",
+    "level": "7ème",
+    "name": "7ème 4",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C7-05",
+    "level": "7ème",
+    "name": "7ème 5",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C7-06",
+    "level": "7ème",
+    "name": "7ème 6",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C7-07",
+    "level": "7ème",
+    "name": "7ème 7",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C7-08",
+    "level": "7ème",
+    "name": "7ème 8",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C8-01",
+    "level": "8ème",
+    "name": "8ème 1",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C8-02",
+    "level": "8ème",
+    "name": "8ème 2",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C8-03",
+    "level": "8ème",
+    "name": "8ème 3",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C8-04",
+    "level": "8ème",
+    "name": "8ème 4",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C8-05",
+    "level": "8ème",
+    "name": "8ème 5",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C9-01",
+    "level": "9ème",
+    "name": "9ème 1",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C9-02",
+    "level": "9ème",
+    "name": "9ème 2",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "id": "C9-03",
+    "level": "9ème",
+    "name": "9ème 3",
+    "groups": [
+      "G1",
+      "G2"
+    ]
+  }
+]

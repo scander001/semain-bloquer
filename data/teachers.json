@@ -1,0 +1,200 @@
+[
+  {
+    "id": "T-01",
+    "name": "Prof1",
+    "subjects": [
+      "Arabe"
+    ],
+    "classes": [
+      "7ème 1",
+      "8ème 1"
+    ]
+  },
+  {
+    "id": "T-02",
+    "name": "Prof2",
+    "subjects": [
+      "Arabe"
+    ],
+    "classes": [
+      "7ème 2",
+      "9ème 1"
+    ]
+  },
+  {
+    "id": "T-03",
+    "name": "Prof3",
+    "subjects": [
+      "Mathématiques"
+    ],
+    "classes": [
+      "7ème 3",
+      "8ème 2"
+    ]
+  },
+  {
+    "id": "T-04",
+    "name": "Prof4",
+    "subjects": [
+      "Mathématiques"
+    ],
+    "classes": [
+      "7ème 4",
+      "9ème 2"
+    ]
+  },
+  {
+    "id": "T-05",
+    "name": "Prof5",
+    "subjects": [
+      "Anglais"
+    ],
+    "classes": [
+      "7ème 5",
+      "8ème 3"
+    ]
+  },
+  {
+    "id": "T-06",
+    "name": "Prof6",
+    "subjects": [
+      "Anglais"
+    ],
+    "classes": [
+      "7ème 6",
+      "9ème 3"
+    ]
+  },
+  {
+    "id": "T-07",
+    "name": "Prof7",
+    "subjects": [
+      "Technique"
+    ],
+    "classes": [
+      "7ème 7",
+      "8ème 4"
+    ]
+  },
+  {
+    "id": "T-08",
+    "name": "Prof8",
+    "subjects": [
+      "Technique"
+    ],
+    "classes": [
+      "7ème 8",
+      "9ème 1"
+    ]
+  },
+  {
+    "id": "T-09",
+    "name": "Prof9",
+    "subjects": [
+      "Français"
+    ],
+    "classes": [
+      "8ème 5",
+      "9ème 2"
+    ]
+  },
+  {
+    "id": "T-10",
+    "name": "Prof10",
+    "subjects": [
+      "Sciences naturelles"
+    ],
+    "classes": [
+      "7ème 1",
+      "9ème 3"
+    ]
+  },
+  {
+    "id": "T-11",
+    "name": "Prof11",
+    "subjects": [
+      "Physique"
+    ],
+    "classes": [
+      "7ème 2",
+      "8ème 1"
+    ]
+  },
+  {
+    "id": "T-12",
+    "name": "Prof12",
+    "subjects": [
+      "Histoire"
+    ],
+    "classes": [
+      "7ème 3",
+      "8ème 5"
+    ]
+  },
+  {
+    "id": "T-13",
+    "name": "Prof13",
+    "subjects": [
+      "Géographie"
+    ],
+    "classes": [
+      "7ème 4",
+      "9ème 1"
+    ]
+  },
+  {
+    "id": "T-14",
+    "name": "Prof14",
+    "subjects": [
+      "Informatique"
+    ],
+    "classes": [
+      "7ème 5",
+      "9ème 2"
+    ]
+  },
+  {
+    "id": "T-15",
+    "name": "Prof15",
+    "subjects": [
+      "Éducation civique"
+    ],
+    "classes": [
+      "7ème 6",
+      "8ème 2"
+    ]
+  },
+  {
+    "id": "T-16",
+    "name": "Prof16",
+    "subjects": [
+      "Français"
+    ],
+    "classes": [
+      "7ème 7",
+      "8ème 3"
+    ]
+  },
+  {
+    "id": "T-17",
+    "name": "Prof17",
+    "subjects": [
+      "Sciences naturelles"
+    ],
+    "classes": [
+      "7ème 8",
+      "8ème 4"
+    ]
+  },
+  {
+    "id": "T-18",
+    "name": "Prof18",
+    "subjects": [
+      "Histoire"
+    ],
+    "classes": [
+      "7ème 1",
+      "9ème 3"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "level": "7ème",
+    "classCount": 8,
+    "classes": [
+      "7ème 1",
+      "7ème 2",
+      "7ème 3",
+      "7ème 4",
+      "7ème 5",
+      "7ème 6",
+      "7ème 7",
+      "7ème 8"
+    ]
+  },
+  {
+    "level": "8ème",
+    "classCount": 5,
+    "classes": [
+      "8ème 1",
+      "8ème 2",
+      "8ème 3",
+      "8ème 4",
+      "8ème 5"
+    ]
+  },
+  {
+    "level": "9ème",
+    "classCount": 3,
+    "classes": [
+      "9ème 1",
+      "9ème 2",
+      "9ème 3"
+    ]
+  }
+]

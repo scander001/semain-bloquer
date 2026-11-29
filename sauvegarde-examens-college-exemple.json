@@ -1,0 +1,827 @@
+{
+  "version": 5,
+  "exportedAt": "2026-11-29T07:11:55.737544+00:00",
+  "subjects": [
+    "Arabe",
+    "Mathématiques",
+    "Anglais",
+    "Technique",
+    "Français",
+    "Sciences naturelles",
+    "Physique",
+    "Histoire",
+    "Géographie",
+    "Informatique",
+    "Éducation civique"
+  ],
+  "teachers": [
+    {
+      "id": "T-01",
+      "name": "Prof1",
+      "subjects": [
+        "Arabe"
+      ],
+      "classes": [
+        "7ème 1",
+        "8ème 1"
+      ]
+    },
+    {
+      "id": "T-02",
+      "name": "Prof2",
+      "subjects": [
+        "Arabe"
+      ],
+      "classes": [
+        "7ème 2",
+        "9ème 1"
+      ]
+    },
+    {
+      "id": "T-03",
+      "name": "Prof3",
+      "subjects": [
+        "Mathématiques"
+      ],
+      "classes": [
+        "7ème 3",
+        "8ème 2"
+      ]
+    },
+    {
+      "id": "T-04",
+      "name": "Prof4",
+      "subjects": [
+        "Mathématiques"
+      ],
+      "classes": [
+        "7ème 4",
+        "9ème 2"
+      ]
+    },
+    {
+      "id": "T-05",
+      "name": "Prof5",
+      "subjects": [
+        "Anglais"
+      ],
+      "classes": [
+        "7ème 5",
+        "8ème 3"
+      ]
+    },
+    {
+      "id": "T-06",
+      "name": "Prof6",
+      "subjects": [
+        "Anglais"
+      ],
+      "classes": [
+        "7ème 6",
+        "9ème 3"
+      ]
+    },
+    {
+      "id": "T-07",
+      "name": "Prof7",
+      "subjects": [
+        "Technique"
+      ],
+      "classes": [
+        "7ème 7",
+        "8ème 4"
+      ]
+    },
+    {
+      "id": "T-08",
+      "name": "Prof8",
+      "subjects": [
+        "Technique"
+      ],
+      "classes": [
+        "7ème 8",
+        "9ème 1"
+      ]
+    },
+    {
+      "id": "T-09",
+      "name": "Prof9",
+      "subjects": [
+        "Français"
+      ],
+      "classes": [
+        "8ème 5",
+        "9ème 2"
+      ]
+    },
+    {
+      "id": "T-10",
+      "name": "Prof10",
+      "subjects": [
+        "Sciences naturelles"
+      ],
+      "classes": [
+        "7ème 1",
+        "9ème 3"
+      ]
+    },
+    {
+      "id": "T-11",
+      "name": "Prof11",
+      "subjects": [
+        "Physique"
+      ],
+      "classes": [
+        "7ème 2",
+        "8ème 1"
+      ]
+    },
+    {
+      "id": "T-12",
+      "name": "Prof12",
+      "subjects": [
+        "Histoire"
+      ],
+      "classes": [
+        "7ème 3",
+        "8ème 5"
+      ]
+    },
+    {
+      "id": "T-13",
+      "name": "Prof13",
+      "subjects": [
+        "Géographie"
+      ],
+      "classes": [
+        "7ème 4",
+        "9ème 1"
+      ]
+    },
+    {
+      "id": "T-14",
+      "name": "Prof14",
+      "subjects": [
+        "Informatique"
+      ],
+      "classes": [
+        "7ème 5",
+        "9ème 2"
+      ]
+    },
+    {
+      "id": "T-15",
+      "name": "Prof15",
+      "subjects": [
+        "Éducation civique"
+      ],
+      "classes": [
+        "7ème 6",
+        "8ème 2"
+      ]
+    },
+    {
+      "id": "T-16",
+      "name": "Prof16",
+      "subjects": [
+        "Français"
+      ],
+      "classes": [
+        "7ème 7",
+        "8ème 3"
+      ]
+    },
+    {
+      "id": "T-17",
+      "name": "Prof17",
+      "subjects": [
+        "Sciences naturelles"
+      ],
+      "classes": [
+        "7ème 8",
+        "8ème 4"
+      ]
+    },
+    {
+      "id": "T-18",
+      "name": "Prof18",
+      "subjects": [
+        "Histoire"
+      ],
+      "classes": [
+        "7ème 1",
+        "9ème 3"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "C7-01",
+      "level": "7ème",
+      "name": "7ème 1"
+    },
+    {
+      "id": "C7-02",
+      "level": "7ème",
+      "name": "7ème 2"
+    },
+    {
+      "id": "C7-03",
+      "level": "7ème",
+      "name": "7ème 3"
+    },
+    {
+      "id": "C7-04",
+      "level": "7ème",
+      "name": "7ème 4"
+    },
+    {
+      "id": "C7-05",
+      "level": "7ème",
+      "name": "7ème 5"
+    },
+    {
+      "id": "C7-06",
+      "level": "7ème",
+      "name": "7ème 6"
+    },
+    {
+      "id": "C7-07",
+      "level": "7ème",
+      "name": "7ème 7"
+    },
+    {
+      "id": "C7-08",
+      "level": "7ème",
+      "name": "7ème 8"
+    },
+    {
+      "id": "C8-01",
+      "level": "8ème",
+      "name": "8ème 1"
+    },
+    {
+      "id": "C8-02",
+      "level": "8ème",
+      "name": "8ème 2"
+    },
+    {
+      "id": "C8-03",
+      "level": "8ème",
+      "name": "8ème 3"
+    },
+    {
+      "id": "C8-04",
+      "level": "8ème",
+      "name": "8ème 4"
+    },
+    {
+      "id": "C8-05",
+      "level": "8ème",
+      "name": "8ème 5"
+    },
+    {
+      "id": "C9-01",
+      "level": "9ème",
+      "name": "9ème 1"
+    },
+    {
+      "id": "C9-02",
+      "level": "9ème",
+      "name": "9ème 2"
+    },
+    {
+      "id": "C9-03",
+      "level": "9ème",
+      "name": "9ème 3"
+    }
+  ],
+  "exams": [
+    {
+      "id": "EX-01-01",
+      "date": "2026-11-30",
+      "slot": "8ème",
+      "subject": "Arabe",
+      "start": "08:00",
+      "end": "10:00",
+      "durationMinutes": 120,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-11-30|08:00|10:00",
+      "classIds": [
+        "C8-01",
+        "C8-02",
+        "C8-03",
+        "C8-04",
+        "C8-05"
+      ],
+      "classCount": 5,
+      "groupCount": 10,
+      "rooms": {
+        "C8-01:G1": "Salle 01",
+        "C8-01:G2": "Salle 02",
+        "C8-02:G1": "Salle 03",
+        "C8-02:G2": "Salle 04",
+        "C8-03:G1": "Salle 05",
+        "C8-03:G2": "Salle 06",
+        "C8-04:G1": "Salle 07",
+        "C8-04:G2": "Salle 08",
+        "C8-05:G1": "Salle 09",
+        "C8-05:G2": "Salle 10"
+      },
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-01-02",
+      "date": "2026-11-30",
+      "slot": "9ème",
+      "subject": "Arabe",
+      "start": "08:00",
+      "end": "10:00",
+      "durationMinutes": 120,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-11-30|08:00|10:00",
+      "classIds": [
+        "C9-01",
+        "C9-02",
+        "C9-03"
+      ],
+      "classCount": 3,
+      "groupCount": 6,
+      "rooms": {
+        "C9-01:G1": "Salle 11",
+        "C9-01:G2": "Salle 12",
+        "C9-02:G1": "Salle 13",
+        "C9-02:G2": "Salle 14",
+        "C9-03:G1": "Salle 15",
+        "C9-03:G2": "Salle 16"
+      },
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-01-03",
+      "date": "2026-11-30",
+      "slot": "7ème",
+      "subject": "Arabe",
+      "start": "10:00",
+      "end": "12:00",
+      "durationMinutes": 120,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-11-30|10:00|12:00",
+      "classIds": [
+        "C7-01",
+        "C7-02",
+        "C7-03",
+        "C7-04",
+        "C7-05",
+        "C7-06",
+        "C7-07",
+        "C7-08"
+      ],
+      "classCount": 8,
+      "groupCount": 16,
+      "rooms": {
+        "C7-01:G1": "Salle 01",
+        "C7-01:G2": "Salle 02",
+        "C7-02:G1": "Salle 03",
+        "C7-02:G2": "Salle 04",
+        "C7-03:G1": "Salle 05",
+        "C7-03:G2": "Salle 06",
+        "C7-04:G1": "Salle 07",
+        "C7-04:G2": "Salle 08",
+        "C7-05:G1": "Salle 09",
+        "C7-05:G2": "Salle 10",
+        "C7-06:G1": "Salle 11",
+        "C7-06:G2": "Salle 12",
+        "C7-07:G1": "Salle 13",
+        "C7-07:G2": "Salle 14",
+        "C7-08:G1": "Salle 15",
+        "C7-08:G2": "Salle 16"
+      },
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-02-01",
+      "date": "2026-12-01",
+      "slot": "9ème",
+      "subject": "Mathématiques",
+      "start": "08:00",
+      "end": "10:00",
+      "durationMinutes": 120,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-01|08:00|10:00",
+      "classIds": [
+        "C9-01",
+        "C9-02",
+        "C9-03"
+      ],
+      "classCount": 3,
+      "groupCount": 6,
+      "rooms": {
+        "C9-01:G1": "Salle 11",
+        "C9-01:G2": "Salle 12",
+        "C9-02:G1": "Salle 13",
+        "C9-02:G2": "Salle 14",
+        "C9-03:G1": "Salle 15",
+        "C9-03:G2": "Salle 16"
+      },
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 12
+    },
+    {
+      "id": "EX-02-02",
+      "date": "2026-12-01",
+      "slot": "8ème",
+      "subject": "Mathématiques",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-01|08:00|09:00",
+      "classIds": [
+        "C8-01",
+        "C8-02",
+        "C8-03",
+        "C8-04",
+        "C8-05"
+      ],
+      "classCount": 5,
+      "groupCount": 10,
+      "rooms": {
+        "C8-01:G1": "Salle 01",
+        "C8-01:G2": "Salle 02",
+        "C8-02:G1": "Salle 03",
+        "C8-02:G2": "Salle 04",
+        "C8-03:G1": "Salle 05",
+        "C8-03:G2": "Salle 06",
+        "C8-04:G1": "Salle 07",
+        "C8-04:G2": "Salle 08",
+        "C8-05:G1": "Salle 09",
+        "C8-05:G2": "Salle 10"
+      },
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-02-03",
+      "date": "2026-12-01",
+      "slot": "7ème",
+      "subject": "Mathématiques",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-01|10:00|11:00",
+      "classIds": [
+        "C7-01",
+        "C7-02",
+        "C7-03",
+        "C7-04",
+        "C7-05",
+        "C7-06",
+        "C7-07",
+        "C7-08"
+      ],
+      "classCount": 8,
+      "groupCount": 16,
+      "rooms": {
+        "C7-01:G1": "Salle 01",
+        "C7-01:G2": "Salle 02",
+        "C7-02:G1": "Salle 03",
+        "C7-02:G2": "Salle 04",
+        "C7-03:G1": "Salle 05",
+        "C7-03:G2": "Salle 06",
+        "C7-04:G1": "Salle 07",
+        "C7-04:G2": "Salle 08",
+        "C7-05:G1": "Salle 09",
+        "C7-05:G2": "Salle 10",
+        "C7-06:G1": "Salle 11",
+        "C7-06:G2": "Salle 12",
+        "C7-07:G1": "Salle 13",
+        "C7-07:G2": "Salle 14",
+        "C7-08:G1": "Salle 15",
+        "C7-08:G2": "Salle 16"
+      },
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-03-01",
+      "date": "2026-12-02",
+      "slot": "9ème",
+      "subject": "Anglais",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-02|08:00|09:00",
+      "classIds": [
+        "C9-01",
+        "C9-02",
+        "C9-03"
+      ],
+      "classCount": 3,
+      "groupCount": 6,
+      "rooms": {
+        "C9-01:G1": "Salle 11",
+        "C9-01:G2": "Salle 12",
+        "C9-02:G1": "Salle 13",
+        "C9-02:G2": "Salle 14",
+        "C9-03:G1": "Salle 15",
+        "C9-03:G2": "Salle 16"
+      },
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-03-02",
+      "date": "2026-12-02",
+      "slot": "8ème",
+      "subject": "Anglais",
+      "start": "08:00",
+      "end": "09:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-02|08:00|09:00",
+      "classIds": [
+        "C8-01",
+        "C8-02",
+        "C8-03",
+        "C8-04",
+        "C8-05"
+      ],
+      "classCount": 5,
+      "groupCount": 10,
+      "rooms": {
+        "C8-01:G1": "Salle 01",
+        "C8-01:G2": "Salle 02",
+        "C8-02:G1": "Salle 03",
+        "C8-02:G2": "Salle 04",
+        "C8-03:G1": "Salle 05",
+        "C8-03:G2": "Salle 06",
+        "C8-04:G1": "Salle 07",
+        "C8-04:G2": "Salle 08",
+        "C8-05:G1": "Salle 09",
+        "C8-05:G2": "Salle 10"
+      },
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-03-03",
+      "date": "2026-12-02",
+      "slot": "7ème",
+      "subject": "Anglais",
+      "start": "09:00",
+      "end": "10:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-02|09:00|10:00",
+      "classIds": [
+        "C7-01",
+        "C7-02",
+        "C7-03",
+        "C7-04",
+        "C7-05",
+        "C7-06",
+        "C7-07",
+        "C7-08"
+      ],
+      "classCount": 8,
+      "groupCount": 16,
+      "rooms": {
+        "C7-01:G1": "Salle 01",
+        "C7-01:G2": "Salle 02",
+        "C7-02:G1": "Salle 03",
+        "C7-02:G2": "Salle 04",
+        "C7-03:G1": "Salle 05",
+        "C7-03:G2": "Salle 06",
+        "C7-04:G1": "Salle 07",
+        "C7-04:G2": "Salle 08",
+        "C7-05:G1": "Salle 09",
+        "C7-05:G2": "Salle 10",
+        "C7-06:G1": "Salle 11",
+        "C7-06:G2": "Salle 12",
+        "C7-07:G1": "Salle 13",
+        "C7-07:G2": "Salle 14",
+        "C7-08:G1": "Salle 15",
+        "C7-08:G2": "Salle 16"
+      },
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-03-04",
+      "date": "2026-12-02",
+      "slot": "8ème",
+      "subject": "Technique",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-02|10:00|11:00",
+      "classIds": [
+        "C8-01",
+        "C8-02",
+        "C8-03",
+        "C8-04",
+        "C8-05"
+      ],
+      "classCount": 5,
+      "groupCount": 10,
+      "rooms": {
+        "C8-01:G1": "Salle 01",
+        "C8-01:G2": "Salle 02",
+        "C8-02:G1": "Salle 03",
+        "C8-02:G2": "Salle 04",
+        "C8-03:G1": "Salle 05",
+        "C8-03:G2": "Salle 06",
+        "C8-04:G1": "Salle 07",
+        "C8-04:G2": "Salle 08",
+        "C8-05:G1": "Salle 09",
+        "C8-05:G2": "Salle 10"
+      },
+      "supervisorsRequired": 10,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-03-05",
+      "date": "2026-12-02",
+      "slot": "9ème",
+      "subject": "Technique",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-02|10:00|11:00",
+      "classIds": [
+        "C9-01",
+        "C9-02",
+        "C9-03"
+      ],
+      "classCount": 3,
+      "groupCount": 6,
+      "rooms": {
+        "C9-01:G1": "Salle 11",
+        "C9-01:G2": "Salle 12",
+        "C9-02:G1": "Salle 13",
+        "C9-02:G2": "Salle 14",
+        "C9-03:G1": "Salle 15",
+        "C9-03:G2": "Salle 16"
+      },
+      "supervisorsRequired": 6,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    },
+    {
+      "id": "EX-03-06",
+      "date": "2026-12-02",
+      "slot": "7ème",
+      "subject": "Technique",
+      "start": "11:00",
+      "end": "12:00",
+      "durationMinutes": 60,
+      "label": "Jeu de test · calendrier fourni",
+      "eventGroupId": "2026-12-02|11:00|12:00",
+      "classIds": [
+        "C7-01",
+        "C7-02",
+        "C7-03",
+        "C7-04",
+        "C7-05",
+        "C7-06",
+        "C7-07",
+        "C7-08"
+      ],
+      "classCount": 8,
+      "groupCount": 16,
+      "rooms": {
+        "C7-01:G1": "Salle 01",
+        "C7-01:G2": "Salle 02",
+        "C7-02:G1": "Salle 03",
+        "C7-02:G2": "Salle 04",
+        "C7-03:G1": "Salle 05",
+        "C7-03:G2": "Salle 06",
+        "C7-04:G1": "Salle 07",
+        "C7-04:G2": "Salle 08",
+        "C7-05:G1": "Salle 09",
+        "C7-05:G2": "Salle 10",
+        "C7-06:G1": "Salle 11",
+        "C7-06:G2": "Salle 12",
+        "C7-07:G1": "Salle 13",
+        "C7-07:G2": "Salle 14",
+        "C7-08:G1": "Salle 15",
+        "C7-08:G2": "Salle 16"
+      },
+      "supervisorsRequired": 16,
+      "eventSupervisorsRequired": 16,
+      "replacementCount": 2,
+      "replacementCountMax": 2
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R-01",
+      "name": "Salle 01",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-02",
+      "name": "Salle 02",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-03",
+      "name": "Salle 03",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-04",
+      "name": "Salle 04",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-05",
+      "name": "Salle 05",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-06",
+      "name": "Salle 06",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-07",
+      "name": "Salle 07",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-08",
+      "name": "Salle 08",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-09",
+      "name": "Salle 09",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-10",
+      "name": "Salle 10",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-11",
+      "name": "Salle 11",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-12",
+      "name": "Salle 12",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-13",
+      "name": "Salle 13",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-14",
+      "name": "Salle 14",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-15",
+      "name": "Salle 15",
+      "maxStudents": 30
+    },
+    {
+      "id": "R-16",
+      "name": "Salle 16",
+      "maxStudents": 30
+    }
+  ]
+}
